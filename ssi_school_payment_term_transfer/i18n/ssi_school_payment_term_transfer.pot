@@ -763,6 +763,16 @@ msgid "Optional free-form explanation for this transfer."
 msgstr ""
 
 #. module: ssi_school_payment_term_transfer
+#: model:ir.model.fields,help:ssi_school_payment_term_transfer.field_school_payment_term_transfer__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_school_payment_term_transfer
 #: model:ir.model.fields,field_description:ssi_school_payment_term_transfer.field_school_enrollment__transfer_count
 msgid "Payment Term Transfer Count"
 msgstr ""
@@ -1144,4 +1154,14 @@ msgstr ""
 #. module: ssi_school_payment_term_transfer
 #: model:ir.model.fields,help:ssi_school_payment_term_transfer.field_school_payment_term_transfer__reason_id
 msgid "Why this amount is being moved between payment terms."
+msgstr ""
+
+#. module: ssi_school_payment_term_transfer
+#: model:ir.model.fields,help:ssi_school_payment_term_transfer.field_school_payment_term_transfer__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
